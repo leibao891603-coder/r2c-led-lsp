@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">R2C呼吸灯</string>
+    <string name="module_desc">自定义夏普 R2C/803SH 呼吸灯：通知/充电/充满/低电量颜色、常亮/闪烁/硬件呼吸、亮度与间隔</string>
+</resources>
