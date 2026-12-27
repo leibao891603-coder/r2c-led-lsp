@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.longqi.r2cled"
+    android:versionCode="9"
+    android:versionName="1.8">
+
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:label="@string/app_name"
+        android:description="@string/module_desc"
+        android:icon="@android:drawable/presence_online"
+        android:theme="@android:style/Theme.DeviceDefault"
+        android:allowBackup="false">
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".TestReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="com.longqi.r2cled.TEST_LED" />
+                <action android:name="com.longqi.r2cled.CANCEL_LED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
