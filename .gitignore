@@ -1,5 +1,5 @@
-toolchain/
-out/
 *.keystore
 *.apk
 *.idsig
+out/
+toolchain/

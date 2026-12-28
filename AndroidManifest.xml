@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.longqi.r2cled"
-    android:versionCode="9"
-    android:versionName="1.8">
-
+    package="com.longqi.r2chandle"
+    android:versionCode="13"
+    android:versionName="2.2">
     <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
-
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-
     <application
         android:label="@string/app_name"
         android:description="@string/module_desc"
@@ -25,6 +22,10 @@
                 <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".LedSettingsActivity"
+            android:exported="true"
+            android:label="R2C呼吸灯" />
         <receiver android:name=".TestReceiver" android:exported="true">
             <intent-filter>
                 <action android:name="com.longqi.r2cled.TEST_LED" />
